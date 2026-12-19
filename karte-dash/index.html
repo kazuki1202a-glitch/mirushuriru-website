@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Karte-Dash（カルテダッシュ）</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+    background: #f5f7fa;
+    color: #1f2d3d;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 48px 28px;
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  }
+  h1 { font-size: 28px; letter-spacing: 0.04em; color: #1b3a5c; margin-bottom: 6px; }
+  .kana { font-size: 14px; color: #6b7a8c; margin-bottom: 28px; }
+  .lead { font-size: 16px; line-height: 1.9; margin-bottom: 28px; }
+  .note {
+    display: inline-block;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #1b3a5c;
+    background: #eef3f9;
+    border-radius: 8px;
+    padding: 14px 18px;
+  }
+  @media (max-width: 440px) {
+    body { padding: 16px 10px; }
+    .card { padding: 36px 14px; }
+    h1 { font-size: 26px; }
+    .lead { font-size: 15px; }
+    .note { font-size: 14px; padding: 12px 10px; }
+  }
+  .signup { margin-top: 28px; }
+  .signup p { font-size: 14px; color: #6b7a8c; margin-bottom: 12px; }
+  .btn {
+    display: inline-block;
+    background: #1b3a5c;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 14px 28px;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>Karte-Dash</h1>
+    <p class="kana">カルテダッシュ</p>
+    <p class="lead">
+      診察室での記録の負担を、<br>
+      少しでも軽くするためのソフトウェアです。
+    </p>
+    <p class="note">
+      現在、ホームページを準備しています。<br>
+      公開まで、いましばらくお待ちください。
+    </p>
+    <div class="signup">
+      <p>公開をメールでお知らせします。</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd3u01SQHnmlci8-4arOXbRLVbfUmwQhY6HC2LjmsdOTWJYPQ/viewform" rel="noopener">お知らせを受け取る</a>
+    </div>
+  </main>
+</body>
+</html>
